@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="CONDICIONAL 1 IDADE"/>
+        <attribute name="authors" value="I1HSA"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-06 09:19:39 "/>
+        <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODIyOzIwMjYtMDQtMDY7IjA4OjAyOjQxICI7MjQwNw=="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODIyOzIwMjYtMDQtMDY7IjA5OjE5OjM5ICI7MTsyNTMx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="idade" type="Integer" array="False" size=""/>
+            <declare name="nome" type="String" array="False" size=""/>
+            <output expression="&quot; me informe o seu nome&quot;" newline="True"/>
+            <input variable="nome"/>
+            <output expression="&quot;agora me informe sua idade&quot;" newline="True"/>
+            <input variable="idade"/>
+            <if expression="idade &gt;= 18">
+                <then>
+                    <output expression="nome &amp; &quot;, voc&#234; tem &quot; &amp; idade &amp; &quot; anos, portanto voc&#234; &#233; MAIOR de idade.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="nome &amp; &quot;, voc&#234; tem &quot; &amp; idade &amp; &quot; anos, portanto voc&#234; &#233; MENOR de idade. &quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
